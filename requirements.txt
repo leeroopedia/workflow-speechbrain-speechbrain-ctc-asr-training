@@ -1,0 +1,6 @@
+speechbrain>=1.0.0
+torch>=2.0.0
+torchaudio>=2.0.0
+hyperpyyaml>=1.2.0
+sentencepiece>=0.1.97
+transformers>=4.30.0

@@ -1,0 +1,18 @@
+# ============================================================================
+# French CommonVoice CTC ASR with wav2vec2
+#
+# Override the default config for French language training.
+# Usage:
+#   python scripts/train.py config/default.yaml \
+#       --data_folder /data/CommonVoice/fr \
+#       --language fr \
+#       --accented_letters True
+# ============================================================================
+
+# Language-specific overrides
+language: fr
+accented_letters: True
+output_neurons: 42  # French character set is larger than English
+
+# French wav2vec2 model
+wav2vec2_hub: LeBenchmark/wav2vec2-FR-7K-large
